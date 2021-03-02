@@ -1,1 +1,50 @@
-Welcome to the disciple-tools-prayer-campaigns wiki!
+[![Build Status](https://travis-ci.com/DiscipleTools/disciple-tools-prayer-campaigns.svg?branch=master)](https://travis-ci.com/DiscipleTools/disciple-tools-prayer-campaigns)
+
+# Disciple Tools - Prayer Campaigns
+
+Add prayer campaigns to your strategy inside Disciple.Tools. This module adds the ability to
+mobilize saturation prayer for specific locations. It creates embeddable mobilization forms
+for users to sign up, and direct links for them to manage their subscription, with a username and
+password.
+
+## Purpose
+
+At the root of all movements you find extra-ordinary prayer. Adding this module to your disciple tools system, allows
+you to publish a prayer subscriptions form with the supporting management tools for subscribers through email magic links.
+
+## Usage
+
+#### Will Do
+
+- Adds a prayer-warrior post type to the system.
+- Adds a magic registration form to the system to be published on a prayer mobilization website.
+- Adds management interactions for subscribing and unsubscribing of prayer-warriors.
+
+#### Will Not Do
+
+- Mobilize prayer-warriors for you.
+- Pray for you
+
+## Requirements
+
+- Disciple Tools Theme installed on a Wordpress Server
+
+## Installing
+
+- Install as a standard Disciple.Tools/Wordpress plugin in the system Admin/Plugins area.
+- Requires the user role of Administrator.
+
+## Contribution
+
+Contributions welcome. You can report issues and bugs in the
+[Issues](https://github.com/DiscipleTools/disciple-tools-prayer-campaigns/issues) section of the repo. You can present ideas
+in the [Discussions](https://github.com/DiscipleTools/disciple-tools-prayer-campaigns/discussions) section of the repo. And
+code contributions are welcome using the [Pull Request](https://github.com/DiscipleTools/disciple-tools-prayer-campaigns/pulls)
+system for git. For a more details on contribution see the
+[contribution guidelines](https://github.com/DiscipleTools/disciple-tools-prayer-campaigns/blob/master/CONTRIBUTING.md).
+
+
+## Screenshots
+
+![screenshot](https://via.placeholder.com/600x150)
+
