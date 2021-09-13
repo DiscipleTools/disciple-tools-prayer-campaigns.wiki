@@ -44,7 +44,5 @@ system for git. For a more details on contribution see the
 [contribution guidelines](https://github.com/DiscipleTools/disciple-tools-prayer-campaigns/blob/master/CONTRIBUTING.md).
 
 
-## Screenshots
 
-![screenshot](https://via.placeholder.com/600x150)
 
